@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # If the URL is the root, send to public/index.php
+    RewriteRule ^$ public/ [L]
+
+    # Otherwise send everything to the public folder
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
